@@ -1,0 +1,18 @@
+[
+    {
+      "user_id": "1001",
+      "month": "2025-01",
+      "amount": 145.5,
+      "breakdown": {
+        "base_plan": 100,
+        "extra_data": 20,
+        "vas": 15.5,
+        "tax": 10
+      },
+      "usage": {
+        "data_used": "12GB/10GB",
+        "minutes_used": "450/500"
+      }
+    }
+  ]
+  

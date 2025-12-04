@@ -1,0 +1,11 @@
+[
+    {
+      "user_id": "1001",
+      "bundle_name": "10GB Monthly",
+      "expiry_date": "2025-02-01",
+      "status": "active",
+      "remaining_data": "2GB",
+      "auto_renew": true
+    }
+  ]
+  
